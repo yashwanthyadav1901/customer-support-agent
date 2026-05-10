@@ -14,8 +14,8 @@ import time
 
 import structlog
 
-from customer_support.agent.state import AgentState
-from customer_support.tools.bug_tracker import create_bug_ticket
+from agent.state import AgentState
+from tools.bug_tracker import create_bug_ticket
 
 logger = structlog.get_logger(__name__)
 
