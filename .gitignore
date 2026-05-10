@@ -1,0 +1,7 @@
+.env
+server.key
+server.crt
+server.csr
+logs/
+.vscode/
+__pycache__/
